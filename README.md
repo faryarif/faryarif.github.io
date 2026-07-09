@@ -1,2 +1,2 @@
 # faryarif.github.io
-Fary's Personal Web Portfolio
+My Personal Web Portfolio
